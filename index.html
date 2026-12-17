@@ -1,13 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Remas Alroubie — Home</title>
-  <link rel="stylesheet" href="remasalroubie.css" />
-  <link rel="icon" type="image/png" href="images/logo.png" />
-  <script src="lang.js"></script>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Remas Alroubie — Home</title>
+<link href="remasalroubie.css" rel="stylesheet"/>
+<link href="images/brand.webp" rel="icon" type="image/png"/>
+<script src="lang.js"></script>
+<style>
     /* ===== HERO REDESIGN ===== */
     .hero {
       min-height: 100vh;
@@ -346,145 +347,130 @@
       .hero-content h1 { font-size: 2.5rem; }
     }
   </style>
-  <link rel="stylesheet" href="motion.css" />
-  <script src="motion.js" defer></script>
-  <link rel="stylesheet" href="redesign.css" />
-  <script src="redesign.js" defer></script>
+<link href="motion.css" rel="stylesheet"/>
+<script defer="" src="motion.js"></script>
+<link href="redesign.css" rel="stylesheet"/>
+<script defer="" src="redesign.js"></script>
+<link href="edition.css" rel="stylesheet"/><script defer="" src="edition.js"></script>
 </head>
 <body>
+<div id="progress-bar"></div>
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<nav>
+<a class="logo" href="index.html"><img alt="Remas Alroubie" class="logo-img" src="images/brand.webp"/><span>REMAS ALROUBIE</span></a>
+<ul>
+<li><a class="active" data-ar="الرئيسية" data-en="Home" href="index.html">Home</a></li>
+<li><a data-ar="أعمالي" data-en="Work" href="mywork.html">Work</a></li>
+<li><a data-ar="المهارات" data-en="Skills" href="skills.html">Skills</a></li>
+<li><a data-ar="الشهادات" data-en="Certificates" href="certificates.html">Certificates</a></li>
 
-  <div id="progress-bar"></div>
-  <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-
-  <nav>
-    <a href="index.html" class="logo"><img src="images/logo.png" alt="Remas Alroubie" class="logo-img"><span>REMAS ALROUBIE</span></a>
-    <ul>
-      <li><a href="index.html" class="active" data-en="Home" data-ar="الرئيسية">Home</a></li>
-      <li><a href="mywork.html" data-en="Work" data-ar="أعمالي">Work</a></li>
-      <li><a href="skills.html" data-en="Skills" data-ar="المهارات">Skills</a></li>
-      <li><a href="certificates.html" data-en="Certificates" data-ar="الشهادات">Certificates</a></li>
-      <li><a href="contact.html" data-en="Contact" data-ar="تواصل">Contact</a></li>
-      <li><button class="lang-btn" onclick="toggleLang()">العربية</button></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-orb orb1"></div>
-    <div class="hero-orb orb2"></div>
-    <div class="hero-orb orb3"></div>
-
-    <div class="hero-content">
-      <p class="hero-greeting" data-en="Welcome to my portfolio" data-ar="أهلاً بك في موقعي">Welcome to my portfolio</p>
-      <h1 data-en="I'm Remas Alroubie" data-ar="أنا ريماس الربيعي">I'm Remas Alroubie</h1>
-      <div class="hero-badge" id="hero-badge">
-        <span id="typed-text"></span><span class="typing-cursor"></span>
-      </div>
-      <p class="hero-desc"
-        data-en="Turning raw data into clear, meaningful insights. Data Science student at Umm Al-Qura University — passionate about Python, Power BI, SQL, and building things that make an impact."
-        data-ar="أحوّل البيانات الخام إلى رؤى واضحة وذات معنى. طالبة علم بيانات في جامعة أم القرى — شغوفة بـ Python وPower BI وSQL وبناء أشياء تُحدث فرقاً حقيقياً.">
+<li><a data-ar="رحلتي" data-en="Journey" href="journey.html">Journey</a></li><li><a data-ar="تواصل" data-en="Contact" href="contact.html">Contact</a></li><li><button class="lang-btn" onclick="toggleLang()">العربية</button></li>
+</ul>
+</nav>
+<!-- HERO -->
+<section class="hero">
+<div class="hero-orb orb1"></div>
+<div class="hero-orb orb2"></div>
+<div class="hero-orb orb3"></div>
+<div class="hero-content"><div class="edition-eyebrow">01 / PERSONAL PORTFOLIO</div>
+<p class="hero-greeting" data-ar="أهلاً بك في موقعي" data-en="Welcome to my portfolio">Welcome to my portfolio</p>
+<h1 data-ar="ريماس الربيعي" data-en="Remas Alroubie">Remas Alroubie</h1>
+<div class="hero-badge" id="hero-badge">
+<span id="typed-text"></span><span class="typing-cursor"></span>
+</div>
+<p class="hero-desc" data-ar="أحوّل البيانات الخام إلى رؤى واضحة وذات معنى. طالبة علم بيانات في جامعة أم القرى — شغوفة بـ Python وPower BI وSQL وبناء أشياء تُحدث فرقاً حقيقياً." data-en="Turning raw data into clear, meaningful insights. Data Science student at Umm Al-Qura University — passionate about Python, Power BI, SQL, and building things that make an impact.">
         Turning raw data into clear, meaningful insights. Data Science student at Umm Al-Qura University — passionate about Python, Power BI, SQL, and building things that make an impact.
       </p>
-      <div class="hero-btns">
-        <a href="mywork.html" class="btn-hero-primary" data-en="View My Work" data-ar="أعمالي">View My Work</a>
-        <a href="contact.html" class="btn-hero-outline" data-en="Contact Me" data-ar="تواصل معي">Contact Me</a>
-      </div>
-    </div>
-
-    <div class="scroll-hint">
-      <div class="scroll-line"></div>
-      <span data-en="scroll" data-ar="تمرير">scroll</span>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <section class="stats-section">
-    <div class="stats-inner">
-      <div class="stat-item fade-in">
-        <div class="stat-number">5+</div>
-        <div class="stat-label" data-en="Projects" data-ar="مشروع">Projects</div>
-      </div>
-      <div class="stat-item fade-in">
-        <div class="stat-number">10+</div>
-        <div class="stat-label" data-en="Certificates" data-ar="شهادة">Certificates</div>
-      </div>
-      <div class="stat-item fade-in">
-        <div class="stat-number">3+</div>
-        <div class="stat-label" data-en="Years Learning" data-ar="سنوات تعلم">Years Learning</div>
-      </div>
-      <div class="stat-item fade-in">
-        <div class="stat-number">∞</div>
-        <div class="stat-label" data-en="Curiosity" data-ar="فضول">Curiosity</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section>
-    <div class="about-section">
-      <div class="fade-in">
-        <p class="about-label" data-en="About Me" data-ar="عني">About Me</p>
-        <h2 data-en="Data is my language." data-ar="البيانات هي لغتي.">Data is my language.</h2>
-        <p data-en="I'm a second-year Data Science student at the College of Computing, Umm Al-Qura University. I'm passionate about machine learning, data analytics, and building digital tools that solve real problems."
-           data-ar="أنا طالبة في السنة الثالثة لتخصص علم البيانات بكلية الحاسبات في جامعة أم القرى. شغوفة بتعلم الآلة وتحليل البيانات وبناء أدوات رقمية تحل مشكلات حقيقية.">
-          I'm a third-year Data Science student at the College of Computing, Umm Al-Qura University. I'm passionate about machine learning, data analytics, and building digital tools that solve real problems.
+<div class="hero-btns">
+<a class="btn-hero-primary" data-ar="أعمالي" data-en="View My Work" href="mywork.html">View My Work</a>
+<a class="btn-hero-outline" data-ar="تواصل معي" data-en="Contact Me" href="contact.html">Contact Me</a>
+</div>
+</div>
+<div class="hero-brand"><img alt="RA monogram" src="images/brand.webp"/><span>DATA / DESIGN / DISCOVERY</span></div><div class="scroll-hint">
+<div class="scroll-line"></div>
+<span data-ar="تمرير" data-en="scroll">scroll</span>
+</div>
+</section>
+<!-- STATS -->
+<section class="stats-section">
+<div class="stats-inner">
+<div class="stat-item fade-in">
+<div class="stat-number">9</div>
+<div class="stat-label" data-ar="مشروع" data-en="Projects">Projects</div>
+</div>
+<div class="stat-item fade-in">
+<div class="stat-number">14</div>
+<div class="stat-label" data-ar="شهادة" data-en="Certificates">Certificates</div>
+</div>
+<div class="stat-item fade-in">
+<div class="stat-number">Top 10%</div>
+<div class="stat-label" data-ar="مسابقة أرامكو للاستشارات" data-en="Aramco Consulting Championship">Aramco Consulting Championship</div>
+</div>
+<div class="stat-item fade-in">
+<div class="stat-number">15K+</div>
+<div class="stat-label" data-ar="صورة نفايات" data-en="Waste images">Waste images</div>
+</div>
+</div>
+</section>
+<!-- ABOUT -->
+<section>
+<div class="about-section">
+<div class="fade-in">
+<p class="about-label" data-ar="عني" data-en="About Me">About Me</p>
+<h2 data-ar="البيانات هي لغتي." data-en="Data is my language.">Data is my language.</h2>
+<p data-ar="أنا طالبة في تخصص علم البيانات بكلية الحاسبات في جامعة أم القرى. شغوفة بتعلم الآلة وتحليل البيانات وبناء أدوات رقمية تحل مشكلات حقيقية." data-en="I'm a Data Science student at the College of Computing, Umm Al-Qura University. I'm passionate about machine learning, data analytics, and building digital tools that solve real problems.">
+          I'm a Data Science student at the College of Computing, Umm Al-Qura University. I'm passionate about machine learning, data analytics, and building digital tools that solve real problems.
         </p>
-        <p data-en="When I'm not studying or coding, I'm designing apps, exploring new datasets, or finding creative ways to visualize information."
-           data-ar="وعندما لا أكون أدرس أو أكتب كوداً، أصمم تطبيقات أستكشف مجموعات بيانات جديدة، أو أجد طرقاً إبداعية لتصور المعلومات.">
+<p data-ar="وعندما لا أكون أدرس أو أكتب كوداً، أصمم تطبيقات أستكشف مجموعات بيانات جديدة، أو أجد طرقاً إبداعية لتصور المعلومات." data-en="When I'm not studying or coding, I'm designing apps, exploring new datasets, or finding creative ways to visualize information.">
           When I'm not studying or coding, I'm designing  apps, exploring new datasets, or finding creative ways to visualize information.
         </p>
-        <div class="about-tags">
-          <span class="about-tag">Python</span>
-          <span class="about-tag">Tableau</span>
-          <span class="about-tag">SQL</span>
-          <span class="about-tag">Machine Learning</span>
-          <span class="about-tag">Data Analysis</span>
-          <span class="about-tag">HTML & CSS</span>
-        </div>
-      </div>
-      <div class="about-img-box fade-in">
-        <img src="images/logo.png" alt="Remas Alroubie" />
-      </div>
-    </div>
-  </section>
-
-  <!-- TOOLS -->
-  <section class="tools-section">
-    <div class="tools-inner">
-      <p class="about-label" style="text-align:center;" data-en="Tools & Technologies" data-ar="الأدوات والتقنيات">Tools & Technologies</p>
-      <div class="tools-grid">
-        <div class="tool-card fade-in"><div class="tool-icon">🐍</div><div class="tool-name">Python</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">📊</div><div class="tool-name">Tableau</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">🗄️</div><div class="tool-name">SQL</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">📋</div><div class="tool-name">Microsoft Excel</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">🤖</div><div class="tool-name">Scikit-learn</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">🌐</div><div class="tool-name">HTML & CSS</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">🐙</div><div class="tool-name">GitHub</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">☁️</div><div class="tool-name">pandas</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">☕</div><div class="tool-name">Java</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">📐</div><div class="tool-name">Statistics</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">🧹</div><div class="tool-name">Data Cleaning</div></div>
-        <div class="tool-card fade-in"><div class="tool-icon">🔢</div><div class="tool-name">NumPy</div></div>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- CTA -->
-  <section class="cta-section">
-    <h2 class="fade-in" data-en="Let's work together." data-ar="لنعمل معاً.">Let's work together.</h2>
-    <p class="fade-in" data-en="Have a project in mind or just want to say hi? I'd love to hear from you." data-ar="هل لديك مشروع في ذهنك أو تريد فقط التواصل؟ سيسعدني سماعك.">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
-    <div class="fade-in" style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
-      <a href="contact.html" class="btn-hero-primary" data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</a>
-      <a href="mywork.html" class="btn-hero-outline" data-en="See My Work" data-ar="أعمالي">See My Work</a>
-    </div>
-  </section>
-
-  <footer>
-    <p data-en="© 2025 Remas Alroubie. All rights reserved." data-ar=".© 2025 ريماس الربيعي. جميع الحقوق محفوظة">© 2025 Remas Alroubie. All rights reserved.</p>
-  </footer>
-
-  <script>
+<div class="about-tags">
+<span class="about-tag">Python</span>
+<span class="about-tag">Tableau</span>
+<span class="about-tag">SQL</span>
+<span class="about-tag">Machine Learning</span>
+<span class="about-tag">Data Analysis</span>
+<span class="about-tag">HTML &amp; CSS</span>
+</div>
+</div>
+<div class="about-img-box fade-in">
+<img alt="Remas Alroubie" src="images/brand.webp"/>
+</div>
+</div>
+</section>
+<section class="edition-section"><p class="edition-eyebrow" data-ar="مختارات من أعمالي" data-en="SELECTED WORK">SELECTED WORK</p><h2 class="" data-ar="أعمال تتحدث عن نفسها." data-en="Evidence over promises.">Evidence over promises.</h2><div class="edition-grid"><article class="edition-card"><span class="edition-eyebrow">01 / CONSULTING</span><strong class="edition-metric">2026</strong><h3 data-ar="مسابقة أرامكو للاستشارات" data-en="Aramco Consulting Championship">Aramco Consulting Championship</h3><p data-ar="تحليل حجم السوق والتقييم ودراسة الاستثمار." data-en="Market sizing, valuation and investment case analysis.">Market sizing, valuation and investment case analysis.</p><a class="edition-btn" data-ar="استكشف المشروع ↗" data-en="Explore case study ↗" href="consulting.html">Explore case study ↗</a></article><article class="edition-card"><span class="edition-eyebrow">02 / ML</span><strong class="edition-metric">12</strong><h3 class="" data-ar="تصنيف النفايات المنزلية" data-en="Household Waste Classification">Household Waste Classification</h3><p class="" data-ar="مقارنة CNN وMobileNetV2 وSVM." data-en="Comparison of CNN, MobileNetV2 and SVM.">Comparison of CNN, MobileNetV2 and SVM.</p><a class="edition-btn" data-ar="استكشف المشروع ↗" data-en="Explore case study ↗" href="waste.html">Explore case study ↗</a></article><article class="edition-card"><span class="edition-eyebrow">03 / ANALYTICS</span><strong class="edition-metric">01</strong><h3 class="" data-ar="السياحة المحلية السعودية" data-en="Saudi Domestic Tourism">Saudi Domestic Tourism</h3><p class="" data-ar="تصوير تفاعلي للسياحة باستخدام Tableau وFlourish." data-en="Interactive tourism visualization with Tableau and Flourish.">Interactive tourism visualization with Tableau and Flourish.</p><a class="edition-btn" data-ar="استكشف المشروع ↗" data-en="Explore case study ↗" href="tourism.html">Explore case study ↗</a></article></div><a class="edition-btn" data-ar="جميع المشاريع →" data-en="All projects →" href="mywork.html">All projects →</a></section><!-- TOOLS -->
+<section class="tools-section">
+<div class="tools-inner">
+<p class="about-label" data-ar="الأدوات والتقنيات" data-en="Tools &amp; Technologies" style="text-align:center;">Tools &amp; Technologies</p>
+<div class="tools-grid">
+<div class="tool-card fade-in"><div class="tool-icon">🐍</div><div class="tool-name">Python</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">📊</div><div class="tool-name">Tableau</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">🗄️</div><div class="tool-name">SQL</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">📋</div><div class="tool-name">Microsoft Excel</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">🤖</div><div class="tool-name">Scikit-learn</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">🌐</div><div class="tool-name">HTML &amp; CSS</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">🐙</div><div class="tool-name">GitHub</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">☁️</div><div class="tool-name">pandas</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">☕</div><div class="tool-name">Java</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">📐</div><div class="tool-name">Statistics</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">🧹</div><div class="tool-name">Data Cleaning</div></div>
+<div class="tool-card fade-in"><div class="tool-icon">🔢</div><div class="tool-name">NumPy</div></div>
+</div>
+</div>
+</section>
+<!-- CTA -->
+<section class="cta-section">
+<h2 class="fade-in" data-ar="لنعمل معاً." data-en="Let's work together.">Let's work together.</h2>
+<p class="fade-in" data-ar="هل لديك مشروع في ذهنك أو تريد فقط التواصل؟ سيسعدني سماعك." data-en="Have a project in mind or just want to say hi? I'd love to hear from you.">Have a project in mind or just want to say hi? I'd love to hear from you.</p>
+<div class="fade-in" style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+<a class="btn-hero-primary" data-ar="تواصل معي" data-en="Get In Touch" href="contact.html">Get In Touch</a>
+<a class="btn-hero-outline" data-ar="أعمالي" data-en="See My Work" href="mywork.html">See My Work</a>
+</div>
+</section>
+<footer>
+<p data-ar=".© 2026 ريماس الربيعي. جميع الحقوق محفوظة" data-en="© 2026 Remas Alroubie. All rights reserved.">© 2026 Remas Alroubie. All rights reserved.</p>
+</footer>
+<script>
     const words = ['Data Scientist', 'Data Analyst', 'Problem Solver', 'ML Engineer'];
     const wordsAr = ['عالمة بيانات', 'محللة بيانات', 'مهندسة تعلم آلة'];
     let wordIndex = 0, charIndex = 0, deleting = false;
@@ -518,6 +504,5 @@
     }, { threshold: 0.1 });
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   </script>
-
 </body>
 </html>

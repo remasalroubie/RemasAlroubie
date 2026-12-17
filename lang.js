@@ -6,7 +6,7 @@
       if (el.classList.contains('lang-btn')) return;
       el.innerHTML = isArabic ? el.getAttribute('data-ar') : el.getAttribute('data-en');
     });
-    document.body.classList.toggle('rtl', isArabic);
+    document.body.classList.toggle('rtl', isArabic); document.documentElement.lang=isArabic?'ar':'en'; document.documentElement.dir=isArabic?'rtl':'ltr'; document.dispatchEvent(new Event('portfolio-language'));
     // Update lang button text only
     const btn = document.querySelector('.lang-btn');
     if (btn) btn.textContent = isArabic ? 'English' : 'العربية';

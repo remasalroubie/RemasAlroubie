@@ -1,13 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact — Remas Alroubie</title>
-  <link rel="stylesheet" href="remasalroubie.css" />
-  <link rel="icon" type="image/png" href="images/logo.png" />
-  <script src="lang.js"></script>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact — Remas Alroubie</title>
+<link href="remasalroubie.css" rel="stylesheet"/>
+<link href="images/brand.webp" rel="icon" type="image/png"/>
+<script src="lang.js"></script>
+<style>
     /* ===== HERO ===== */
     .contact-hero {
       padding: 7rem 2rem 4rem;
@@ -293,134 +294,102 @@
     }
     body.rtl .contact-main { direction: rtl; }
   </style>
-  <link rel="stylesheet" href="motion.css" />
-  <script src="motion.js" defer></script>
-  <link rel="stylesheet" href="redesign.css" />
-  <script src="redesign.js" defer></script>
+<link href="motion.css" rel="stylesheet"/>
+<script defer="" src="motion.js"></script>
+<link href="redesign.css" rel="stylesheet"/>
+<script defer="" src="redesign.js"></script>
+<link href="edition.css" rel="stylesheet"/><script defer="" src="edition.js"></script>
 </head>
 <body>
+<div id="progress-bar"></div>
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<nav>
+<a class="logo" href="index.html"><img alt="Remas Alroubie" class="logo-img" src="images/brand.webp"/><span>REMAS ALROUBIE</span></a>
+<ul>
+<li><a data-ar="الرئيسية" data-en="Home" href="index.html">Home</a></li>
+<li><a data-ar="أعمالي" data-en="Work" href="mywork.html">Work</a></li>
+<li><a data-ar="المهارات" data-en="Skills" href="skills.html">Skills</a></li>
+<li><a data-ar="الشهادات" data-en="Certificates" href="certificates.html">Certificates</a></li>
 
-  <div id="progress-bar"></div>
-  <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-
-  <nav>
-    <a href="index.html" class="logo"><img src="images/logo.png" alt="Remas Alroubie" class="logo-img"><span>REMAS ALROUBIE</span></a>
-    <ul>
-      <li><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
-      <li><a href="mywork.html" data-en="Work" data-ar="أعمالي">Work</a></li>
-      <li><a href="skills.html" data-en="Skills" data-ar="المهارات">Skills</a></li>
-      <li><a href="certificates.html" data-en="Certificates" data-ar="الشهادات">Certificates</a></li>
-      <li><a href="contact.html" class="active" data-en="Contact" data-ar="تواصل">Contact</a></li>
-      <li><button class="lang-btn" onclick="toggleLang()">العربية</button></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <div class="contact-hero">
-    <p class="contact-hero-label" data-en="I'd love to hear from you" data-ar="يسعدني التواصل معك">I'd love to hear from you</p>
-    <h1 data-en="Let's Connect" data-ar="لنتواصل">Let's Connect</h1>
-    <p data-en="Whether you have a project idea, a question, or just want to say hi — my inbox is always open." data-ar="سواء كان لديك فكرة مشروع أو سؤال أو تريد فقط التحدث — أنا هنا.">Whether you have a project idea, a question, or just want to say hi — my inbox is always open.</p>
-  </div>
-
-  <!-- MAIN -->
-  <div class="contact-main">
-
-    <!-- LEFT: Contact Cards -->
-    <div class="contact-cards-section fade-in">
-      <h2 data-en="Get in touch" data-ar="تواصل معي">Get in touch</h2>
-      <p data-en="Choose whatever way works best for you." data-ar="اختر الطريقة الأنسب لك.">Choose whatever way works best for you.</p>
-
-      <a href="mailto:remasalroubiei@icloud.com" class="contact-card-link">
-        <div class="contact-card-icon">📧</div>
-        <div class="contact-card-text">
-          <span class="contact-card-label" data-en="Email" data-ar="البريد الإلكتروني">Email</span>
-          <span class="contact-card-value">remasalroubiei@icloud.com</span>
-        </div>
-        <span class="contact-card-arrow">→</span>
-      </a>
-
-      <a href="tel:+966550220982" class="contact-card-link">
-        <div class="contact-card-icon">📞</div>
-        <div class="contact-card-text">
-          <span class="contact-card-label" data-en="Phone" data-ar="الهاتف">Phone</span>
-          <span class="contact-card-value">+966 55 022 0982</span>
-        </div>
-        <span class="contact-card-arrow">→</span>
-      </a>
-
-      <a href="https://github.com/remasalroubie" target="_blank" class="contact-card-link">
-        <div class="contact-card-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#a67c3d">
-            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
-          </svg>
-        </div>
-        <div class="contact-card-text">
-          <span class="contact-card-label">GitHub</span>
-          <span class="contact-card-value">github.com/remasalroubie</span>
-        </div>
-        <span class="contact-card-arrow">→</span>
-      </a>
-
-      <p class="social-row-title" data-en="Social Media" data-ar="التواصل الاجتماعي">Social Media</p>
-      <div class="social-row">
-        <a href="https://www.linkedin.com/in/remas-al-roubie" target="_blank" class="social-pill">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#a67c3d">
-            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-          </svg>
+<li><a data-ar="رحلتي" data-en="Journey" href="journey.html">Journey</a></li><li><a class="active" data-ar="تواصل" data-en="Contact" href="contact.html">Contact</a></li><li><button class="lang-btn" onclick="toggleLang()">العربية</button></li>
+</ul>
+</nav>
+<!-- HERO -->
+<div class="contact-hero">
+<p class="contact-hero-label" data-ar="يسعدني التواصل معك" data-en="I'd love to hear from you">I'd love to hear from you</p>
+<h1 data-ar="لنتواصل" data-en="Let's Connect">Let's Connect</h1>
+<p data-ar="سواء كان لديك فكرة مشروع أو سؤال أو تريد فقط التحدث — أنا هنا." data-en="Whether you have a project idea, a question, or just want to say hi — my inbox is always open.">Whether you have a project idea, a question, or just want to say hi — my inbox is always open.</p>
+</div>
+<!-- MAIN -->
+<div class="contact-main">
+<!-- LEFT: Contact Cards -->
+<div class="contact-cards-section fade-in">
+<h2 data-ar="تواصل معي" data-en="Get in touch">Get in touch</h2>
+<p data-ar="اختر الطريقة الأنسب لك." data-en="Choose whatever way works best for you.">Choose whatever way works best for you.</p>
+<a class="contact-card-link" href="mailto:remasalroubiei@icloud.com">
+<div class="contact-card-icon">📧</div>
+<div class="contact-card-text">
+<span class="contact-card-label" data-ar="البريد الإلكتروني" data-en="Email">Email</span>
+<span class="contact-card-value">remasalroubiei@icloud.com</span>
+</div>
+<span class="contact-card-arrow">→</span>
+</a><a class="contact-card-link" href="https://x.com/RemasAlroubie" rel="noopener noreferrer" target="_blank"><div class="contact-card-icon">𝕏</div><div class="contact-card-text"><span class="contact-card-label">X</span><span class="contact-card-value">@RemasAlroubie</span></div><span class="contact-card-arrow">→</span></a>
+<a class="contact-card-link" href="https://github.com/remasalroubie" rel="noopener noreferrer" target="_blank">
+<div class="contact-card-icon">
+<svg fill="#a67c3d" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
+</svg>
+</div>
+<div class="contact-card-text">
+<span class="contact-card-label">GitHub</span>
+<span class="contact-card-value">github.com/remasalroubie</span>
+</div>
+<span class="contact-card-arrow">→</span>
+</a>
+<p class="social-row-title" data-ar="التواصل الاجتماعي" data-en="Social Media">Social Media</p>
+<div class="social-row">
+<a class="social-pill" href="https://www.linkedin.com/in/remas-al-roubie" rel="noopener noreferrer" target="_blank">
+<svg fill="#a67c3d" height="16" viewbox="0 0 24 24" width="16" xmlns="http://www.w3.org/2000/svg">
+<path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+</svg>
           LinkedIn
         </a>
-        <a href="https://twitter.com/RemasAlroubie" target="_blank" class="social-pill">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#a67c3d">
-            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.253 5.622 5.911-5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-          </svg>
-          X
-        </a>
-      </div>
-    </div>
-
-    <!-- RIGHT: Form -->
-    <div class="form-section fade-in">
-      <h2 data-en="Send a message" data-ar="أرسل رسالة">Send a message</h2>
-      <p data-en="Fill out the form and I'll get back to you as soon as possible." data-ar="أملأ النموذج وسأرد عليك في أقرب وقت ممكن.">Fill out the form and I'll get back to you as soon as possible.</p>
-
-      <div class="form-box">
-        <!-- Form -->
-        <form id="contact-form" onsubmit="handleSubmit(event)">
-          <div class="form-group">
-            <label data-en="Name" data-ar="الاسم">Name</label>
-            <input type="text" name="name" id="name"
-              placeholder="Your name" required />
-          </div>
-          <div class="form-group">
-            <label data-en="Email" data-ar="البريد الإلكتروني">Email</label>
-            <input type="email" name="email" id="email"
-              placeholder="your@email.com" required />
-          </div>
-          <div class="form-group">
-            <label data-en="Message" data-ar="الرسالة">Message</label>
-            <textarea name="message" id="message"
-              placeholder="What's on your mind?" required></textarea>
-          </div>
-          <button type="submit" class="submit-btn" id="submit-btn"
-            data-en="Send Message ✉️" data-ar="إرسال الرسالة ✉️">Send Message ✉️</button>
-        </form>
-
-        <!-- Success -->
-        <div class="success-msg" id="success-msg">
-          <div class="success-icon">✓</div>
-          <h3 data-en="Message Sent!" data-ar="تم الإرسال!">Message Sent!</h3>
-          <p data-en="Thank you for reaching out. I'll get back to you as soon as possible." data-ar="شكراً لتواصلك معي. سأرد عليك في أقرب وقت ممكن.">Thank you for reaching out. I'll get back to you as soon as possible.</p>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <footer>
-    <p data-en="© 2025 Remas Alroubie. All rights reserved." data-ar=".© 2025 ريماس الربيعي. جميع الحقوق محفوظة">© 2025 Remas Alroubie. All rights reserved.</p>
-  </footer>
-
-  <script>
+<a aria-label="X / Twitter" class="social-pill" href="https://x.com/RemasAlroubie" rel="noopener noreferrer" target="_blank">𝕏   X (Twitter)</a></div>
+</div>
+<!-- RIGHT: Form -->
+<div class="form-section fade-in">
+<h2 data-ar="أرسل رسالة" data-en="Send a message">Send a message</h2>
+<p data-ar="أملأ النموذج وسأرد عليك في أقرب وقت ممكن." data-en="Fill out the form and I'll get back to you as soon as possible.">Fill out the form and I'll get back to you as soon as possible.</p>
+<div class="form-box">
+<!-- Form -->
+<form id="contact-form" onsubmit="handleSubmit(event)">
+<div class="form-group">
+<label data-ar="الاسم" data-en="Name">Name</label>
+<input id="name" name="name" placeholder="Your name" required="" type="text"/>
+</div>
+<div class="form-group">
+<label data-ar="البريد الإلكتروني" data-en="Email">Email</label>
+<input id="email" name="email" placeholder="your@email.com" required="" type="email"/>
+</div>
+<div class="form-group">
+<label data-ar="الرسالة" data-en="Message">Message</label>
+<textarea id="message" name="message" placeholder="What's on your mind?" required=""></textarea>
+</div>
+<button class="submit-btn" data-ar="إرسال الرسالة ✉️" data-en="Send Message ✉️" id="submit-btn" type="submit">Send Message ✉️</button>
+</form>
+<!-- Success -->
+<div class="success-msg" id="success-msg">
+<div class="success-icon">✓</div>
+<h3 data-ar="تم الإرسال!" data-en="Message Sent!">Message Sent!</h3>
+<p data-ar="شكراً لتواصلك معي. سأرد عليك في أقرب وقت ممكن." data-en="Thank you for reaching out. I'll get back to you as soon as possible.">Thank you for reaching out. I'll get back to you as soon as possible.</p>
+</div>
+</div>
+</div>
+</div>
+<footer>
+<p data-ar=".© 2026 ريماس الربيعي. جميع الحقوق محفوظة" data-en="© 2026 Remas Alroubie. All rights reserved.">© 2026 Remas Alroubie. All rights reserved.</p>
+</footer>
+<script>
     // ===== FORM SUBMIT =====
     async function handleSubmit(e) {
       e.preventDefault();
@@ -462,6 +431,5 @@
     }, { threshold: 0.1 });
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   </script>
-
 </body>
 </html>

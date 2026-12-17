@@ -1,13 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Work — Remas Alroubie</title>
-  <link rel="stylesheet" href="remasalroubie.css" />
-  <link rel="icon" type="image/png" href="images/logo.png" />
-  <script src="lang.js"></script>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Work — Remas Alroubie</title>
+<link href="remasalroubie.css" rel="stylesheet"/>
+<link href="images/brand.webp" rel="icon" type="image/png"/>
+<script src="lang.js"></script>
+<style>
     /* ===== HERO ===== */
     .work-hero {
       padding: 7rem 2rem 4rem;
@@ -348,145 +349,132 @@
       .tl-dot-wrap { flex-direction: row; gap: 0.6rem; padding-top: 0; }
     }
   </style>
-  <link rel="stylesheet" href="motion.css" />
-  <script src="motion.js" defer></script>
-  <link rel="stylesheet" href="redesign.css" />
-  <script src="redesign.js" defer></script>
+<link href="motion.css" rel="stylesheet"/>
+<script defer="" src="motion.js"></script>
+<link href="redesign.css" rel="stylesheet"/>
+<script defer="" src="redesign.js"></script>
+<link href="edition.css" rel="stylesheet"/><script defer="" src="edition.js"></script>
 </head>
 <body>
+<div id="progress-bar"></div>
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<nav>
+<a class="logo" href="index.html"><img alt="Remas Alroubie" class="logo-img" src="images/brand.webp"/><span>REMAS ALROUBIE</span></a>
+<ul>
+<li><a data-ar="الرئيسية" data-en="Home" href="index.html">Home</a></li>
+<li><a class="active" data-ar="أعمالي" data-en="Work" href="mywork.html">Work</a></li>
+<li><a data-ar="المهارات" data-en="Skills" href="skills.html">Skills</a></li>
+<li><a data-ar="الشهادات" data-en="Certificates" href="certificates.html">Certificates</a></li>
 
-  <div id="progress-bar"></div>
-  <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-
-  <nav>
-    <a href="index.html" class="logo"><img src="images/logo.png" alt="Remas Alroubie" class="logo-img"><span>REMAS ALROUBIE</span></a>
-    <ul>
-      <li><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
-      <li><a href="mywork.html" class="active" data-en="Work" data-ar="أعمالي">Work</a></li>
-      <li><a href="skills.html" data-en="Skills" data-ar="المهارات">Skills</a></li>
-      <li><a href="certificates.html" data-en="Certificates" data-ar="الشهادات">Certificates</a></li>
-      <li><a href="contact.html" data-en="Contact" data-ar="تواصل">Contact</a></li>
-      <li><button class="lang-btn" onclick="toggleLang()">العربية</button></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <div class="work-hero">
-    <p class="work-hero-label" data-en="Things I've built" data-ar="ما بنيته">Things I've built</p>
-    <h1 data-en="My Work" data-ar="أعمالي">My Work</h1>
-    <p data-en="Click any project to explore the full details, tools, and links." data-ar="اضغط على أي مشروع لاستعراض التفاصيل الكاملة والأدوات والروابط.">Click any project to explore the full details, tools, and links.</p>
-  </div>
-
-  <!-- FILTER -->
-  <div class="filter-bar">
-    <button class="filter-btn active" onclick="filter('all', event)" data-en="All" data-ar="الكل">All</button>
-    <button class="filter-btn" onclick="filter('solo', event)" data-en="Solo" data-ar="فردي">Solo</button>
-    <button class="filter-btn" onclick="filter('group', event)" data-en="Group" data-ar="جماعي">Group</button>
-  </div>
-
-  <!-- TIMELINE -->
-  <div class="timeline-wrapper">
-    <div class="timeline-line"></div>
-
-    <!-- 1. Mental Health -->
-    <div class="tl-item fade-in" data-tags="group 2026" onclick="openModal('mental')">
-      <div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2026</span></div>
-      <div class="tl-content">
-        <div class="tl-img"><img src="img-mental-health.png" alt="Mental Health" /></div>
-        <div class="tl-body">
-          <span class="tl-tag" data-en="Group · Data Integration · 2026" data-ar="جماعي · تكامل البيانات · 2026">Group · Data Integration · 2026</span>
-          <h3 data-en="Mental Health Data Integration & Analytics" data-ar="تكامل وتحليل بيانات الصحة النفسية">Mental Health Data Integration & Analytics</h3>
-          <p data-en="Full data pipeline across 3 datasets — profiling, cleaning, warehouse design & OLAP." data-ar="خط أنابيب بيانات كامل عبر 3 مجموعات بيانات.">Full data pipeline across 3 datasets — profiling, cleaning, warehouse design & OLAP.</p>
-          <div class="tl-pills"><span class="tl-pill">Python</span><span class="tl-pill">SQL</span><span class="tl-pill">Power BI</span></div>
-          <span class="tl-click-hint" data-en="↗ click for details" data-ar="↗ اضغط للتفاصيل">↗ click for details</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 2. ML -->
-    <div class="tl-item fade-in" data-tags="group 2026" onclick="openModal('ml')">
-      <div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2026</span></div>
-      <div class="tl-content">
-        <div class="tl-img"><img src="img-churn.png" alt="ML Project" /></div>
-        <div class="tl-body">
-          <span class="tl-tag" data-en="Group · Machine Learning · 2026" data-ar="جماعي · تعلم الآلة · 2026">Group · Machine Learning · 2026</span>
-          <h3 data-en="Customer Churn Prediction" data-ar="التنبؤ بتسرب العملاء">Customer Churn Prediction</h3>
-          <p data-en="ML pipeline: cleaning, feature engineering, and 3 classification models on Kaggle." data-ar="خط أنابيب ML: تنظيف وهندسة ميزات و3 نماذج تصنيف.">ML pipeline: cleaning, feature engineering, and 3 classification models on Kaggle.</p>
-          <div class="tl-pills"><span class="tl-pill">Python</span><span class="tl-pill">scikit-learn</span><span class="tl-pill">Kaggle</span></div>
-          <span class="tl-click-hint" data-en="↗ click for details" data-ar="↗ اضغط للتفاصيل">↗ click for details</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 3. Remas Fit -->
-    <div class="tl-item fade-in" data-tags="solo 2026" onclick="openModal('fit')">
-      <div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2026</span></div>
-      <div class="tl-content">
-        <div class="tl-img"><img src="img-remas-fit.png" alt="Remas Fit" /></div>
-        <div class="tl-body">
-          <span class="tl-tag" data-en="Solo · Fitness App · 2026" data-ar="فردي · تطبيق لياقة · 2026">Solo · Fitness App · 2026</span>
-          <h3 data-en="Remas Fit" data-ar="ريماس فت">Remas Fit</h3>
-          <p data-en="Arabic-language fitness PWA built independently to help track workouts and goals." data-ar="تطبيق ويب تقدمي للياقة باللغة العربية لتتبع التمارين والأهداف.">Arabic-language fitness PWA built independently to help track workouts and goals.</p>
-          <div class="tl-pills"><span class="tl-pill">HTML</span><span class="tl-pill">CSS</span><span class="tl-pill">JavaScript</span><span class="tl-pill">PWA</span></div>
-          <span class="tl-click-hint" data-en="↗ click for details" data-ar="↗ اضغط للتفاصيل">↗ click for details</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 4. Portfolio -->
-    <div class="tl-item fade-in" data-tags="solo 2026" onclick="openModal('portfolio')">
-      <div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2026</span></div>
-      <div class="tl-content">
-        <div class="tl-img"><img src="img-portfolio.png" alt="Portfolio" /></div>
-        <div class="tl-body">
-          <span class="tl-tag" data-en="Solo · Personal Portfolio · 2026" data-ar="فردي · بورتفوليو شخصي · 2026">Solo · Personal Portfolio · 2026</span>
-          <h3 data-en="Personal Portfolio Website" data-ar="الموقع الشخصي">Personal Portfolio Website</h3>
-          <p data-en="Fully responsive bilingual portfolio site built from scratch and hosted on GitHub Pages." data-ar="موقع بورتفوليو متجاوب وثنائي اللغة بُني من الصفر على GitHub Pages.">Fully responsive bilingual portfolio site built from scratch and hosted on GitHub Pages.</p>
-          <div class="tl-pills"><span class="tl-pill">HTML</span><span class="tl-pill">CSS</span><span class="tl-pill">GitHub Pages</span></div>
-          <span class="tl-click-hint" data-en="↗ click for details" data-ar="↗ اضغط للتفاصيل">↗ click for details</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 5. Health & Happiness -->
-    <div class="tl-item fade-in" data-tags="group 2024" onclick="openModal('health')">
-      <div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2024</span></div>
-      <div class="tl-content">
-        <div class="tl-img"><img src="img-health-and-happines.png" alt="Health and Happiness" /></div>
-        <div class="tl-body">
-          <span class="tl-tag" data-en="Group · High School Graduation · 2024" data-ar="جماعي · تخرج ثانوي · 2024">Group · High School Graduation · 2024</span>
-          <h3 data-en="Health and Happiness" data-ar="الصحة والسعادة">Health and Happiness</h3>
-          <p data-en="Arabic web project helping users find trusted health stores and dietary plans based on their condition." data-ar="مشروع ويب عربي يساعد المستخدمين في إيجاد متاجر صحية وخطط غذائية.">Arabic web project helping users find trusted health stores and dietary plans based on their condition.</p>
-          <div class="tl-pills"><span class="tl-pill">WordPress</span><span class="tl-pill">Canva</span></div>
-          <span class="tl-click-hint" data-en="↗ click for details" data-ar="↗ اضغط للتفاصيل">↗ click for details</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="no-results" id="no-results" data-en="No projects match this filter." data-ar="لا توجد مشاريع تطابق هذا الفلتر.">No projects match this filter.</div>
-  </div>
-
-    <!-- ===== MODAL ===== -->
-  <div class="modal-bg" id="modal" onclick="closeModalBg(event)">
-    <div class="modal-box">
-      <button class="modal-close" onclick="closeModal()">✕</button>
-      <div class="modal-img"><img id="modal-img" src="" alt="" /></div>
-      <div class="modal-body">
-        <span class="modal-tag" id="modal-tag"></span>
-        <h2 id="modal-title"></h2>
-        <p id="modal-desc1"></p>
-        <p id="modal-desc2" style="display:none"></p>
-        <div id="modal-details"></div>
-        <div class="modal-btns" id="modal-btns"></div>
-      </div>
-    </div>
-  </div>
-
-  <footer>
-    <p data-en="© 2025 Remas Alroubie. All rights reserved." data-ar=".© 2025 ريماس الربيعي. جميع الحقوق محفوظة">© 2025 Remas Alroubie. All rights reserved.</p>
-  </footer>
-
-  <script>
+<li><a data-ar="رحلتي" data-en="Journey" href="journey.html">Journey</a></li><li><a data-ar="تواصل" data-en="Contact" href="contact.html">Contact</a></li><li><button class="lang-btn" onclick="toggleLang()">العربية</button></li>
+</ul>
+</nav>
+<!-- HERO -->
+<div class="work-hero">
+<p class="work-hero-label" data-ar="ما بنيته" data-en="Things I've built">Things I've built</p>
+<h1 data-ar="أعمالي" data-en="My Work">My Work</h1>
+<p data-ar="اضغط على أي مشروع لاستعراض التفاصيل الكاملة والأدوات والروابط." data-en="Click any project to explore the full details, tools, and links.">Click any project to explore the full details, tools, and links.</p>
+</div>
+<!-- FILTER -->
+<div class="filter-bar">
+<button class="filter-btn active" data-ar="الكل" data-en="All" onclick="filter('all', event)">All</button>
+<button class="filter-btn" data-ar="فردي" data-en="Solo" onclick="filter('solo', event)">Solo</button>
+<button class="filter-btn" data-ar="جماعي" data-en="Group" onclick="filter('group', event)">Group</button>
+</div>
+<!-- TIMELINE -->
+<div class="timeline-wrapper">
+<div class="timeline-line"></div><div class="tl-item edition-project" data-tags="group ml 2026"><div class="tl-content"><div class="tl-img project-cover"><img alt="Project cover" src="images/img-household-waste.webp"/></div><div class="tl-body"><h3 class="" data-ar="تصنيف النفايات المنزلية" data-en="Household Waste Classification">Household Waste Classification</h3><p class="" data-ar="مقارنة CNN وMobileNetV2 وSVM." data-en="Comparison of CNN, MobileNetV2 and SVM.">Comparison of CNN, MobileNetV2 and SVM.</p><p>Python · CNN · MobileNetV2 · SVM</p><a class="edition-btn" data-ar="دراسة الحالة ↗" data-en="Read case study ↗" href="waste.html">Read case study ↗</a><p class="team-line" data-ar="داليا خالد السحار · ريماس عبدالهادي الربيعي · ريوف علي الزهراني · شوق ناصر البقمي" data-en="Dalia Khalid Alsahar · Rimas Abdulhadi Alrabiei · Ryuf Ali Alzahrani · Shouq Nasser Albaqami">Dalia Khalid Alsahar · Rimas Abdulhadi Alrabiei · Ryuf Ali Alzahrani · Shouq Nasser Albaqami</p></div></div></div><div class="tl-item edition-project" data-tags="group analytics 2026"><div class="tl-content"><div class="tl-img project-cover"><img alt="Project cover" src="images/img-Saudi_Domestic_Tourism.webp"/></div><div class="tl-body"><h3 class="" data-ar="السياحة المحلية السعودية" data-en="Saudi Domestic Tourism">Saudi Domestic Tourism</h3><p class="" data-ar="تصوير تفاعلي للسياحة باستخدام Tableau وFlourish." data-en="Interactive tourism visualization with Tableau and Flourish.">Interactive tourism visualization with Tableau and Flourish.</p><p>Tableau · Flourish</p><a class="edition-btn" data-ar="دراسة الحالة ↗" data-en="Read case study ↗" href="tourism.html">Read case study ↗</a><p class="team-line" data-ar="Sulaf Saleh Alghamdi · Lamar Abdel Aziz Alqurashi · Rawabi Ahmed Alqurashi · ريماس الربيعي · Ryuf Ali Alzaharanr" data-en="Sulaf Saleh Alghamdi · Lamar Abdel Aziz Alqurashi · Rawabi Ahmed Alqurashi · Remas Alroubie · Ryuf Ali Alzaharanr">Sulaf Saleh Alghamdi · Lamar Abdel Aziz Alqurashi · Rawabi Ahmed Alqurashi · Remas Alroubie · Ryuf Ali Alzaharanr</p></div></div></div><div class="tl-item edition-project" data-tags="solo web 2026"><div class="tl-content"><div class="tl-img project-cover"><img alt="Project cover" src="images/life-preview.svg"/></div><div class="tl-body"><h3 class="" data-ar="ريماس لايف" data-en="Remas Life">Remas Life</h3><p class="" data-ar="تقويم شخصي مع تسجيل الدخول والمزامنة السحابية." data-en="Personal calendar with authenticated cloud synchronization.">Personal calendar with authenticated cloud synchronization.</p><p>JavaScript · Firebase</p><a class="edition-btn" data-ar="دراسة الحالة ↗" data-en="Read case study ↗" href="life.html">Read case study ↗</a><p class="team-line" data-ar="ريماس الربيعي — مشروع فردي" data-en="Remas Alroubie — individual project">Remas Alroubie — individual project</p></div></div></div><div class="tl-item edition-project" data-tags="group 2026"><div class="tl-content"><div class="tl-img project-cover"><img alt="Project cover" src="images/img-consulting.webp"/></div><div class="tl-body"><h3 class="" data-ar="مسابقة أرامكو للاستشارات" data-en="Aramco Consulting Championship">Aramco Consulting Championship</h3><p class="" data-ar="Charging the Long Haul" data-en="Charging the Long Haul">Charging the Long Haul</p><p>Excel · Market sizing · Valuation</p><a class="edition-btn" data-ar="دراسة الحالة ↗" data-en="Read case study ↗" href="consulting.html">Read case study ↗</a><p class="team-line" data-ar="ريماس الربيعي · ريوف الثبيتي · ريوف الزهراني · طيف الغامدي · في الزهراني" data-en="Remas Alroubie · Ryuf Al-Thubaiti · Ryuf Alzahrani · Taif Alghamdi · Fai Alzahrani">Remas Alroubie · Ryuf Al-Thubaiti · Ryuf Alzahrani · Taif Alghamdi · Fai Alzahrani</p></div></div></div>
+<!-- 1. Mental Health -->
+<div class="tl-item fade-in" data-tags="group analytics 2026" onclick="openModal('mental')">
+<div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2026</span></div>
+<div class="tl-content">
+<div class="tl-img"><img alt="Mental Health" src="img-mental-health.png"/></div>
+<div class="tl-body">
+<span class="tl-tag" data-ar="جماعي · تكامل البيانات · 2026" data-en="Group · Data Integration · 2026">Group · Data Integration · 2026</span>
+<h3 data-ar="تكامل وتحليل بيانات الصحة النفسية" data-en="Mental Health Data Integration &amp; Analytics">Mental Health Data Integration &amp; Analytics</h3>
+<p data-ar="خط أنابيب بيانات كامل عبر 3 مجموعات بيانات." data-en="Full data pipeline across 3 datasets — profiling, cleaning, warehouse design &amp; OLAP.">Full data pipeline across 3 datasets — profiling, cleaning, warehouse design &amp; OLAP.</p>
+<div class="tl-pills"><span class="tl-pill">Python</span><span class="tl-pill">SQL</span><span class="tl-pill">Power BI</span></div>
+<span class="tl-click-hint" data-ar="↗ اضغط للتفاصيل" data-en="↗ click for details">↗ click for details</span>
+<p class="team-line" data-ar="ريماس الربيعي · لجين القرني · لمار مايت" data-en="Remas Alroubie · Lujain Al-Qarni · Lamar Mohamed Mayet">Remas Alroubie · Lujain Al-Qarni · Lamar Mohamed Mayet</p></div>
+</div>
+</div>
+<!-- 2. ML -->
+<div class="tl-item fade-in" data-tags="group ml 2026" onclick="openModal('ml')">
+<div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2026</span></div>
+<div class="tl-content">
+<div class="tl-img"><img alt="ML Project" src="img-churn.png"/></div>
+<div class="tl-body">
+<span class="tl-tag" data-ar="جماعي · تعلم الآلة · 2026" data-en="Group · Machine Learning · 2026">Group · Machine Learning · 2026</span>
+<h3 data-ar="التنبؤ بتسرب العملاء" data-en="Customer Churn Prediction">Customer Churn Prediction</h3>
+<p data-ar="خط أنابيب ML: تنظيف وهندسة ميزات و3 نماذج تصنيف." data-en="ML pipeline: cleaning, feature engineering, and 3 classification models on Kaggle.">ML pipeline: cleaning, feature engineering, and 3 classification models on Kaggle.</p>
+<div class="tl-pills"><span class="tl-pill">Python</span><span class="tl-pill">scikit-learn</span><span class="tl-pill">Kaggle</span></div>
+<span class="tl-click-hint" data-ar="↗ اضغط للتفاصيل" data-en="↗ click for details">↗ click for details</span>
+<p class="team-line" data-ar="نور الهدى أبوشال · ريماس الربيعي · نجود العتيبي · ميس الزهراني" data-en="Noorulhuda Abushal · Remas Alroubie · Njood Muhaya Alotaibi · Mais Alzahrani">Noorulhuda Abushal · Remas Alroubie · Njood Muhaya Alotaibi · Mais Alzahrani</p></div>
+</div>
+</div>
+<!-- 3. Remas Fit -->
+<div class="tl-item fade-in" data-tags="solo web 2026" onclick="openModal('fit')">
+<div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2026</span></div>
+<div class="tl-content">
+<div class="tl-img"><img alt="Remas Fit" src="img-remas-fit.png"/></div>
+<div class="tl-body">
+<span class="tl-tag" data-ar="فردي · تطبيق لياقة · 2026" data-en="Solo · Fitness App · 2026">Solo · Fitness App · 2026</span>
+<h3 data-ar="ريماس فت" data-en="Remas Fit">Remas Fit</h3>
+<p data-ar="تطبيق ويب تقدمي للياقة باللغة العربية لتتبع التمارين والأهداف." data-en="Arabic-language fitness PWA built independently to help track workouts and goals.">Arabic-language fitness PWA built independently to help track workouts and goals.</p>
+<div class="tl-pills"><span class="tl-pill">HTML</span><span class="tl-pill">CSS</span><span class="tl-pill">JavaScript</span><span class="tl-pill">PWA</span></div>
+<span class="tl-click-hint" data-ar="↗ اضغط للتفاصيل" data-en="↗ click for details">↗ click for details</span>
+<p class="team-line" data-ar="ريماس الربيعي — مشروع فردي" data-en="Remas Alroubie — individual project">Remas Alroubie — individual project</p></div>
+</div>
+</div>
+<!-- 4. Portfolio -->
+<div class="tl-item fade-in" data-tags="solo web 2026" onclick="openModal('portfolio')">
+<div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2026</span></div>
+<div class="tl-content">
+<div class="tl-img"><img alt="Portfolio" src="img-portfolio.jpg"/></div>
+<div class="tl-body">
+<span class="tl-tag" data-ar="فردي · بورتفوليو شخصي · 2026" data-en="Solo · Personal Portfolio · 2026">Solo · Personal Portfolio · 2026</span>
+<h3 data-ar="الموقع الشخصي" data-en="Personal Portfolio Website">Personal Portfolio Website</h3>
+<p data-ar="موقع بورتفوليو متجاوب وثنائي اللغة بُني من الصفر على GitHub Pages." data-en="Fully responsive bilingual portfolio site built from scratch and hosted on GitHub Pages.">Fully responsive bilingual portfolio site built from scratch and hosted on GitHub Pages.</p>
+<div class="tl-pills"><span class="tl-pill">HTML</span><span class="tl-pill">CSS</span><span class="tl-pill">GitHub Pages</span></div>
+<span class="tl-click-hint" data-ar="↗ اضغط للتفاصيل" data-en="↗ click for details">↗ click for details</span>
+<p class="team-line" data-ar="ريماس الربيعي — مشروع فردي" data-en="Remas Alroubie — individual project">Remas Alroubie — individual project</p></div>
+</div>
+</div>
+<!-- 5. Health & Happiness -->
+<div class="tl-item fade-in" data-tags="group 2024" onclick="openModal('health')">
+<div class="tl-dot-wrap"><div class="tl-dot"></div><span class="tl-year">2024</span></div>
+<div class="tl-content">
+<div class="tl-img"><img alt="Health and Happiness" src="img-health-and-happines.png"/></div>
+<div class="tl-body">
+<span class="tl-tag" data-ar="جماعي · تخرج ثانوي · 2024" data-en="Group · High School Graduation · 2024">Group · High School Graduation · 2024</span>
+<h3 data-ar="الصحة والسعادة" data-en="Health and Happiness">Health and Happiness</h3>
+<p data-ar="مشروع ويب عربي يساعد المستخدمين في إيجاد متاجر صحية وخطط غذائية." data-en="Arabic web project helping users find trusted health stores and dietary plans based on their condition.">Arabic web project helping users find trusted health stores and dietary plans based on their condition.</p>
+<div class="tl-pills"><span class="tl-pill">WordPress</span><span class="tl-pill">Canva</span></div>
+<span class="tl-click-hint" data-ar="↗ اضغط للتفاصيل" data-en="↗ click for details">↗ click for details</span>
+<p class="team-line" data-ar="ريماس الربيعي · جمانة السليماني · دانة الريبقان · ريوف الثبيتي · فاطمة القرني" data-en="Remas Alroubie · Jumana Al-Sulaimani · Dana Al-Ribqan · Ruyof Al-Thubaiti · Fatima Al-Qarni">Remas Alroubie · Jumana Al-Sulaimani · Dana Al-Ribqan · Ruyof Al-Thubaiti · Fatima Al-Qarni</p></div>
+</div>
+</div>
+<div class="no-results" data-ar="لا توجد مشاريع تطابق هذا الفلتر." data-en="No projects match this filter." id="no-results">No projects match this filter.</div>
+</div>
+<!-- ===== MODAL ===== -->
+<div class="modal-bg" id="modal" onclick="closeModalBg(event)">
+<div class="modal-box">
+<button class="modal-close" onclick="closeModal()">✕</button>
+<div class="modal-img"><img alt="" id="modal-img" src=""/></div>
+<div class="modal-body">
+<span class="modal-tag" id="modal-tag"></span>
+<h2 id="modal-title"></h2>
+<p id="modal-desc1"></p>
+<p id="modal-desc2" style="display:none"></p>
+<div id="modal-details"></div>
+<div class="modal-btns" id="modal-btns"></div>
+</div>
+</div>
+</div>
+<footer>
+<p data-ar=".© 2026 ريماس الربيعي. جميع الحقوق محفوظة" data-en="© 2026 Remas Alroubie. All rights reserved.">© 2026 Remas Alroubie. All rights reserved.</p>
+</footer>
+<script>
   // ===== PROJECTS DATA =====
   const isAr = () => document.body.classList.contains('rtl');
 
@@ -498,6 +486,7 @@
       desc1: { en: 'A university course project analyzing the relationship between patients\' mental health status, medications, and health insurance systems.', ar: 'مشروع جامعي لتحليل العلاقة بين الحالة النفسية للمرضى والأدوية وأنظمة التأمين الصحي.' },
       desc2: { en: 'Covered the full data pipeline: profiling, cleaning, schema mapping, warehouse design (Star Schema), and OLAP analysis across 3 integrated datasets totaling over 11,800 records.', ar: 'غطّى المشروع خط أنابيب البيانات الكامل: التحليل والتنظيف وتخطيط المخطط وتصميم مستودع البيانات (Star Schema) وتحليل OLAP عبر 3 مجموعات بيانات متكاملة.' },
       details: [
+        { label: { en: "Project team", ar: "فريق العمل" }, pills: [{ en: "Remas Alroubie · Lujain Al-Qarni · Lamar Mohamed Mayet", ar: "ريماس الربيعي · لجين القرني · لمار مايت" }] },
         { label: { en: 'Key Findings', ar: 'أبرز النتائج' }, pills: [{ en: 'Major Depressive Disorder → highest stress', ar: 'الاكتئاب الشديد → أعلى توتر' }, { en: 'Mindfulness Therapy → best progress', ar: 'العلاج بالتأمل → أفضل تقدم' }] },
         { label: { en: 'Built with', ar: 'بُني بـ' }, pills: [{ en: 'Python', ar: 'Python' }, { en: 'SQL', ar: 'SQL' }, { en: 'Excel', ar: 'Excel' }, { en: 'Power BI', ar: 'Power BI' }] },
         { label: { en: 'Team', ar: 'الفريق' }, pills: [{ en: 'Remas Al-Roubie', ar: 'ريماس الربيعي' }, { en: 'Lujain Al-Qarni', ar: 'لجين القرني' }, { en: 'Lamar Mayet', ar: 'لمار مايت' }] },
@@ -514,6 +503,7 @@
       desc1: { en: 'A machine learning project predicting customer churn for a telecom company using the Telco Customer Churn dataset from Kaggle.', ar: 'مشروع تعلم آلة للتنبؤ بتسرب عملاء شركة اتصالات باستخدام مجموعة بيانات Telco من Kaggle.' },
       desc2: { en: 'Covered the full ML pipeline: data cleaning, feature engineering, model training and evaluation with Logistic Regression, Decision Tree, and Random Forest.', ar: 'غطّى خط أنابيب ML الكامل: تنظيف البيانات وهندسة الميزات وتدريب النماذج وتقييمها باستخدام الانحدار اللوجستي وشجرة القرار والغابة العشوائية.' },
       details: [
+        { label: { en: "Project team", ar: "فريق العمل" }, pills: [{ en: "Noorulhuda Abushal · Remas Alroubie · Njood Muhaya Alotaibi · Mais Alzahrani", ar: "نور الهدى أبوشال · ريماس الربيعي · نجود العتيبي · ميس الزهراني" }] },
         { label: { en: 'Models Used', ar: 'النماذج المستخدمة' }, pills: [{ en: 'Logistic Regression', ar: 'الانحدار اللوجستي' }, { en: 'Decision Tree', ar: 'شجرة القرار' }, { en: 'Random Forest', ar: 'الغابة العشوائية' }] },
         { label: { en: 'Built with', ar: 'بُني بـ' }, pills: [{ en: 'Python', ar: 'Python' }, { en: 'scikit-learn', ar: 'scikit-learn' }, { en: 'pandas', ar: 'pandas' }, { en: 'Kaggle', ar: 'Kaggle' }] },
         { label: { en: 'Team', ar: 'الفريق' }, pills: [{ en: 'Remas Al-Roubie', ar: 'ريماس الربيعي' }, { en: 'Mais', ar: 'ميس' }, { en: 'Njood', ar: 'نجود' }, { en: 'Noor Al-Huda', ar: 'نور الهدى' }] },
@@ -530,6 +520,7 @@
       desc1: { en: 'A personal Arabic-language fitness Progressive Web App (PWA) designed and built independently to help users track their workouts and stay consistent with their fitness goals.', ar: 'تطبيق ويب تقدمي (PWA) شخصي باللغة العربية صممته وبنيته بشكل مستقل لمساعدة المستخدمين على تتبع تمارينهم والالتزام بأهدافهم الرياضية.' },
       desc2: { en: '', ar: '' },
       details: [
+        { label: { en: "Project team", ar: "فريق العمل" }, pills: [{ en: "Remas Alroubie — individual project", ar: "ريماس الربيعي — مشروع فردي" }] },
         { label: { en: 'Built with', ar: 'بُني بـ' }, pills: [{ en: 'HTML', ar: 'HTML' }, { en: 'CSS', ar: 'CSS' }, { en: 'JavaScript', ar: 'JavaScript' }, { en: 'PWA', ar: 'PWA' }] },
         { label: { en: 'Features', ar: 'المميزات' }, pills: [{ en: 'Arabic Interface', ar: 'واجهة عربية' }, { en: 'Workout Tracking', ar: 'تتبع التمارين' }, { en: 'Progressive Web App', ar: 'تطبيق ويب تقدمي' }] },
       ],
@@ -538,12 +529,13 @@
       ]
     },
     portfolio: {
-      img: 'img-portfolio.png',
+      img: 'img-portfolio.jpg',
       tag: { en: 'Solo · Personal Portfolio · 2026', ar: 'فردي · بورتفوليو شخصي · 2026' },
       title: { en: 'Personal Portfolio Website', ar: 'الموقع الشخصي' },
       desc1: { en: 'A fully responsive personal portfolio website designed and built from scratch using HTML and CSS. Supports Arabic and English with a one-click language toggle.', ar: 'موقع بورتفوليو شخصي متجاوب صممته وبنيته من الصفر باستخدام HTML وCSS. يدعم اللغتين العربية والإنجليزية بزر تبديل واحد.' },
       desc2: { en: 'Hosted live on GitHub Pages and continuously updated with new projects and improvements.', ar: 'منشور على GitHub Pages ويُحدَّث باستمرار بمشاريع وتحسينات جديدة.' },
       details: [
+        { label: { en: "Project team", ar: "فريق العمل" }, pills: [{ en: "Remas Alroubie — individual project", ar: "ريماس الربيعي — مشروع فردي" }] },
         { label: { en: 'Built with', ar: 'بُني بـ' }, pills: [{ en: 'HTML', ar: 'HTML' }, { en: 'CSS', ar: 'CSS' }, { en: 'GitHub Pages', ar: 'GitHub Pages' }] },
         { label: { en: 'Features', ar: 'المميزات' }, pills: [{ en: 'Bilingual (AR/EN)', ar: 'ثنائي اللغة' }, { en: 'Responsive', ar: 'متجاوب' }, { en: 'Flip Cards', ar: 'بطاقات قلب' }, { en: 'Timeline', ar: 'تايم لاين' }] },
       ],
@@ -558,6 +550,7 @@
       desc1: { en: 'A collaborative Arabic-language web project built during my final year at secondary school in 2024, developed as a graduation project alongside a team of four classmates.', ar: 'مشروع ويب عربي جماعي بنيته خلال سنتي الأخيرة في الثانوية عام 2024، طوّرته كمشروع تخرج مع فريق من أربع زميلات.' },
       desc2: { en: 'The website helps users find trusted health food stores, dietary schedules, and personalized recommendations based on their health condition.', ar: 'يساعد الموقع المستخدمين في إيجاد متاجر غذاء صحي موثوقة وجداول غذائية وتوصيات مخصصة بحسب حالتهم الصحية.' },
       details: [
+        { label: { en: "Project team", ar: "فريق العمل" }, pills: [{ en: "Remas Alroubie · Jumana Al-Sulaimani · Dana Al-Ribqan · Ruyof Al-Thubaiti · Fatima Al-Qarni", ar: "ريماس الربيعي · جمانة السليماني · دانة الريبقان · ريوف الثبيتي · فاطمة القرني" }] },
         { label: { en: 'Health Topics', ar: 'المواضيع الصحية' }, pills: [{ en: 'Obesity', ar: 'السمنة' }, { en: 'Underweight', ar: 'النحافة' }, { en: 'Diabetes', ar: 'السكري' }, { en: 'High Blood Pressure', ar: 'ضغط الدم' }] },
         { label: { en: 'Built with', ar: 'بُني بـ' }, pills: [{ en: 'WordPress', ar: 'WordPress' }, { en: 'Canva', ar: 'Canva' }, { en: 'Adobe Color', ar: 'Adobe Color' }] },
         { label: { en: 'Team', ar: 'الفريق' }, pills: [{ en: 'Remas', ar: 'ريماس' }, { en: 'Fatima', ar: 'فاطمة' }, { en: 'Ruyof', ar: 'ريوف' }, { en: 'Dana', ar: 'دانة' }, { en: 'Jumana', ar: 'جمانة' }] },
@@ -607,7 +600,7 @@
 
     // Buttons
     document.getElementById('modal-btns').innerHTML = p.btns.map(b =>
-      `<a href="${b.href}" target="_blank" class="${b.primary ? 'btn-primary' : 'btn-outline'}">${ar ? b.label.ar : b.label.en}</a>`
+      `<a href="${b.href}" target="_blank" rel="noopener noreferrer" class="${b.primary ? 'btn-primary' : 'btn-outline'}">${ar ? b.label.ar : b.label.en}</a>`
     ).join('');
 
     document.getElementById('modal').classList.add('open');
@@ -638,6 +631,5 @@
   }, { threshold: 0.1 });
   document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   </script>
-
 </body>
 </html>

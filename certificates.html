@@ -1,13 +1,14 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Certificates — Remas Alroubie</title>
-  <link rel="stylesheet" href="remasalroubie.css" />
-  <link rel="icon" type="image/png" href="images/logo.png" />
-  <script src="lang.js"></script>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Certificates — Remas Alroubie</title>
+<link href="remasalroubie.css" rel="stylesheet"/>
+<link href="images/brand.webp" rel="icon" type="image/png"/>
+<script src="lang.js"></script>
+<style>
     /* ===== HERO ===== */
     .cert-hero {
       padding: 7rem 2rem 4rem;
@@ -257,257 +258,220 @@
       .cert-big-grid { grid-template-columns: 1fr; }
     }
   </style>
-  <link rel="stylesheet" href="motion.css" />
-  <script src="motion.js" defer></script>
-  <link rel="stylesheet" href="redesign.css" />
-  <script src="redesign.js" defer></script>
+<link href="motion.css" rel="stylesheet"/>
+<script defer="" src="motion.js"></script>
+<link href="redesign.css" rel="stylesheet"/>
+<script defer="" src="redesign.js"></script>
+<link href="edition.css" rel="stylesheet"/><script defer="" src="edition.js"></script>
 </head>
 <body>
+<div id="progress-bar"></div>
+<button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<div class="modal-overlay" id="certModal" onclick="closeModal(event)">
+<button class="modal-close" onclick="closeCertModal()">✕</button>
+<img alt="Certificate" id="modalImg" src=""/>
+</div>
+<nav>
+<a class="logo" href="index.html"><img alt="Remas Alroubie" class="logo-img" src="images/brand.webp"/><span>REMAS ALROUBIE</span></a>
+<ul>
+<li><a data-ar="الرئيسية" data-en="Home" href="index.html">Home</a></li>
+<li><a data-ar="أعمالي" data-en="Work" href="mywork.html">Work</a></li>
+<li><a data-ar="المهارات" data-en="Skills" href="skills.html">Skills</a></li>
+<li><a class="active" data-ar="الشهادات" data-en="Certificates" href="certificates.html">Certificates</a></li>
 
-  <div id="progress-bar"></div>
-  <button id="back-to-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
-
-  <div class="modal-overlay" id="certModal" onclick="closeModal(event)">
-    <button class="modal-close" onclick="closeCertModal()">✕</button>
-    <img id="modalImg" src="" alt="Certificate" />
-  </div>
-
-  <nav>
-    <a href="index.html" class="logo"><img src="images/logo.png" alt="Remas Alroubie" class="logo-img"><span>REMAS ALROUBIE</span></a>
-    <ul>
-      <li><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
-      <li><a href="mywork.html" data-en="Work" data-ar="أعمالي">Work</a></li>
-      <li><a href="skills.html" data-en="Skills" data-ar="المهارات">Skills</a></li>
-      <li><a href="certificates.html" class="active" data-en="Certificates" data-ar="الشهادات">Certificates</a></li>
-      <li><a href="contact.html" data-en="Contact" data-ar="تواصل">Contact</a></li>
-      <li><button class="lang-btn" onclick="toggleLang()">العربية</button></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <div class="cert-hero">
-    <p class="cert-hero-label" data-en="My Learning Journey" data-ar="مسيرتي التعليمية">My Learning Journey</p>
-    <h1 data-en="Certificates" data-ar="شهاداتي">Certificates</h1>
-    <p data-en="A collection of courses and programs I've completed across technology, design, and professional development." data-ar="مجموعة من الدورات والبرامج التي أتممتها في مجالات التقنية والتصميم والتطوير المهني.">A collection of courses and programs I've completed across technology, design, and professional development.</p>
-  </div>
-
-  <!-- COUNTER STATS -->
-  <div class="cert-stats">
-    <div class="cert-stats-inner">
-      <div class="cert-stat fade-in">
-        <div class="cert-stat-num" id="count-certs">0</div>
-        <div class="cert-stat-label" data-en="Certificates" data-ar="شهادة">Certificates</div>
-      </div>
-      <div class="cert-stat fade-in">
-        <div class="cert-stat-num" id="count-hours">0</div>
-        <div class="cert-stat-label" data-en="Training Hours" data-ar="ساعة تدريبية">Training Hours</div>
-      </div>
-      <div class="cert-stat fade-in">
-        <div class="cert-stat-num" id="count-platforms">0</div>
-        <div class="cert-stat-label" data-en="Platforms" data-ar="منصة">Platforms</div>
-      </div>
-    </div>
-  </div>
-
-  <!-- CERTIFICATES GRID -->
-  <div class="cert-section">
-    <p class="cert-section-label" data-en="All Certificates — Newest First" data-ar="جميع الشهادات — الأحدث أولاً">All Certificates — Newest First</p>
-    <div class="section-divider"></div>
-    <div class="cert-big-grid">
-
-      <!-- EY: CV & LinkedIn Profile -->
-       <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-ey-interview-skills.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-ey-interview-skills.jpg" alt="EY Ripples interview skills Workshop"
-           onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>📄</div>'" />
-        </div>
-        <div class="cert-big-body">
-         <span class="cert-big-platform" data-en="EY" data-ar="EY">EY</span>
-         <h3 data-en="interview skills Workshop" data-ar="ورشة عمل مقدمة من EY عن مهارات المقابلة الشخصية "> EY Ripples interview skills Workshop</h3>
-         <p data-en="Completed a professional development Workshop About interview skills " data-ar="ورشة عمل مقدمة من EY عن مهارات المقابلة الشخصية ">Completed a professional development Workshop About interview skills.</p>
-         <span class="cert-big-date">November 2026</span>
-       </div>
-     </div>
-
-      <!--uqu :Financial Literacy & Personal Budgeting -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-uqu-Financial-culture.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-uqu-Financial-culture.jpg" alt="Financial Literacy & Personal Budgeting"
-           onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>📄</div>'" />
-        </div>
-        <div class="cert-big-body">
-         <span class="cert-big-platform" data-en="Umm Al-Qura University" data-ar="جامعة أم القرى ">Umm Al-Qura University</span>
-         <h3 data-en="Financial Literacy & Personal Budgeting" data-ar="الثقافة المالية والميزانية الشخصية">Financial Literacy & Personal Budgeting</h3>
-         <p data-en="Attendance certificate for a 3-hour training course, Deanship of Student Affairs." data-ar="شهادة حضور لدورة تدريبية مدتها 3 ساعات، مقدمة من عمادة شؤون الطلاب.">Attendance certificate for a 3-hour training course, Deanship of Student Affairs.</p>
-         <span class="cert-big-date">November 2026</span>
-       </div>
-     </div>
-
-
-      <!-- EY: CV & LinkedIn Profile -->
-       <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-ey-cv-linkedin.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-ey-cv-linkedin.jpg" alt="EY Ripples How to Write a Resume & LinkedIn Profile Development Workshop"
-           onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>📄</div>'" />
-        </div>
-        <div class="cert-big-body">
-         <span class="cert-big-platform" data-en="EY" data-ar="EY">EY</span>
-         <h3 data-en="CV & LinkedIn Profile" data-ar="ورشة عمل EY Ripples حول كتابة السيرة الذاتية وتطوير الملف الشخصي على LinkedIn"> EY Ripples How to Write a Resume & LinkedIn Profile Development Workshop</h3>
-         <p data-en="Completed a professional development Workshop on building an effective CV and LinkedIn profile." data-ar="إتمام ورشة عمل  في التطوير المهني حول إعداد سيرة ذاتية فعّالة وتحسين الملف الشخصي على LinkedIn.">Completed a professional development Workshop on building an effective CV and LinkedIn profile. </p>
-         <span class="cert-big-date">November 2026</span>
-       </div>
-     </div>
-
-
-
-      <!--  Microsoft Fabric — June 2026 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-microsoft-fabric.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-microsoft-fabric.jpg" alt="Microsoft Fabric Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>🏢</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="Microsoft" data-ar="مايكروسوفت">Microsoft</span>
-          <h3 data-en="Get Started with Data Warehouses in Microsoft Fabric" data-ar="البدء مع مستودعات البيانات في Microsoft Fabric">Get Started with Data Warehouses in Microsoft Fabric</h3>
-          <p data-en="Completed Microsoft's official course on data warehousing using Microsoft Fabric." data-ar="أتممت دورة مايكروسوفت الرسمية في مستودعات البيانات باستخدام Microsoft Fabric.">Completed Microsoft's official course on data warehousing using Microsoft Fabric.</p>
-          <span class="cert-big-date">June 2026</span>
-        </div>
-      </div>
-
-      <!--  Data Structures — 2025 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-data-structures.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-data-structures.jpg" alt="Data Structures Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>🗂️</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="KorsatCode" data-ar="كورسات كود">KorsatCode</span>
-          <h3 data-en="Data Structures Full Course" data-ar="دورة هياكل البيانات الكاملة">Data Structures Full Course</h3>
-          <p data-en="Completed a full Arabic-language course on Data Structures from KorsatCode." data-ar="أتممت دورة كاملة باللغة العربية في هياكل البيانات من منصة كورسات كود.">Completed a full Arabic-language course on Data Structures from KorsatCode.</p>
-          <span class="cert-big-date">2025</span>
-        </div>
-      </div>
-
-      <!-- Java 103 — 2025 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-java.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-java.jpg" alt="Java Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>💻</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="Satar · Tuwaiq Academy" data-ar="منصة سَطر · أكاديمية طويق">Satar · Tuwaiq Academy</span>
-          <h3 data-en="Java 103 — Advanced Level" data-ar="جافا 103 — المستوى المتقدم">Java 103 — Advanced Level</h3>
-          <p data-en="Advanced Java programming course covering OOP concepts and problem-solving. 7 training hours." data-ar="دورة برمجة Java متقدمة تغطي مفاهيم البرمجة الكائنية وحل المشكلات. 7 ساعات تدريبية.">Advanced Java programming course covering OOP concepts and problem-solving. 7 training hours.</p>
-          <span class="cert-big-date">2025</span>
-        </div>
-      </div>
-
-      <!--  Digital Design — 2024 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-digital-design.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-digital-design.jpg" alt="Digital Design Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>🎨</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="Ministry of Education · Saudi Arabia" data-ar="وزارة التعليم · المملكة العربية السعودية">Ministry of Education · Saudi Arabia</span>
-          <h3 data-en="Digital Design" data-ar="التصميم الرقمي">Digital Design</h3>
-          <p data-en="Elective program in Digital Design during the third semester of the academic year 1445H." data-ar="برنامج اختياري في التصميم الرقمي خلال الفصل الدراسي الثالث للعام الدراسي 1445هـ.">Elective program in Digital Design during the third semester of the academic year 1445H.</p>
-          <span class="cert-big-date">2024</span>
-        </div>
-      </div>
-
-      <!--  HR — 2024 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-hr.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-hr.jpg" alt="HR Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>👥</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="HADAF · Doroob" data-ar="هدف · دروب">HADAF · Doroob</span>
-          <h3 data-en="Introduction to Human Resources Functions" data-ar="مقدمة في مهام الموارد البشرية">Introduction to Human Resources Functions</h3>
-          <p data-en="Introduction to core HR functions and workplace practices. 4 training hours." data-ar="مقدمة في وظائف الموارد البشرية الأساسية. 4 ساعات تدريبية.">Introduction to core HR functions and workplace practices. 4 training hours.</p>
-          <span class="cert-big-date">2024</span>
-        </div>
-      </div>
-
-      <!--  3D Printing — 2024 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-3d.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-3d.jpg" alt="3D Printing Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>🖨️</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="HADAF · Doroob" data-ar="هدف · دروب">HADAF · Doroob</span>
-          <h3 data-en="3D Printing in the Labor Market" data-ar="الطباعة ثلاثية الأبعاد في سوق العمل">3D Printing in the Labor Market</h3>
-          <p data-en="Applications and future of 3D printing technology in professional environments. 2 training hours." data-ar="تطبيقات ومستقبل تقنية الطباعة ثلاثية الأبعاد. ساعتان تدريبيتان.">Applications and future of 3D printing technology in professional environments. 2 training hours.</p>
-          <span class="cert-big-date">2024</span>
-        </div>
-      </div>
-
-      <!--  Accounting — 2023 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-accounting.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-accounting.jpg" alt="Accounting Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>📊</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="Doroob · HRDF" data-ar="دروب · صندوق تنمية الموارد البشرية">Doroob · HRDF</span>
-          <h3 data-en="International Accounting Standards in the Public Sector" data-ar="معايير المحاسبة الدولية في القطاع العام">International Accounting Standards in the Public Sector</h3>
-          <p data-en="IPSAS principles and their application in public sector financial reporting. 5 training hours." data-ar="مبادئ معايير المحاسبة الدولية للقطاع العام وتطبيقها. 5 ساعات تدريبية.">IPSAS principles and their application in public sector financial reporting. 5 training hours.</p>
-          <span class="cert-big-date">2023</span>
-        </div>
-      </div>
-
-      <!--  LinkedIn — 2023 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-linkedin.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-linkedin.jpg" alt="LinkedIn Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>🔍</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="Doroob · HRDF" data-ar="دروب · صندوق تنمية الموارد البشرية">Doroob · HRDF</span>
-          <h3 data-en="Talent Acquisition via LinkedIn" data-ar="استقطاب المواهب عبر LinkedIn">Talent Acquisition via LinkedIn</h3>
-          <p data-en="Strategies for sourcing and attracting talent using LinkedIn effectively. 1 training hour." data-ar="استراتيجيات استقطاب المواهب واستخدام LinkedIn بفاعلية. ساعة تدريبية.">Strategies for sourcing and attracting talent using LinkedIn effectively. 1 training hour.</p>
-          <span class="cert-big-date">2023</span>
-        </div>
-      </div>
-
-      <!--  New Technologies — 2023 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-tech.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-tech.jpg" alt="Tech Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>🤖</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="Doroob · HRDF" data-ar="دروب · صندوق تنمية الموارد البشرية">Doroob · HRDF</span>
-          <h3 data-en="New Technologies and Their Impact on Future Jobs" data-ar="التقنيات الحديثة وأثرها على وظائف المستقبل">New Technologies and Their Impact on Future Jobs</h3>
-          <p data-en="Emerging technologies and how they reshape career paths and the job market. 1 training hour." data-ar="التقنيات الناشئة وكيف تعيد تشكيل المسارات المهنية وسوق العمل. ساعة تدريبية.">Emerging technologies and how they reshape career paths and the job market. 1 training hour.</p>
-          <span class="cert-big-date">2023</span>
-        </div>
-      </div>
-
-      <!--  Partnerships — 2023 -->
-      <div class="cert-big-card fade-in" onclick="openCertModal('images/cert-partnerships.jpg')">
-        <div class="cert-big-img">
-          <img src="images/cert-partnerships.jpg" alt="Partnerships Certificate"
-            onerror="this.parentElement.innerHTML='<div class=\'cert-big-img-fallback\'>🤝</div>'" />
-        </div>
-        <div class="cert-big-body">
-          <span class="cert-big-platform" data-en="Doroob · HRDF" data-ar="دروب · صندوق تنمية الموارد البشرية">Doroob · HRDF</span>
-          <h3 data-en="Partnerships Activation" data-ar="تفعيل الشراكات">Partnerships Activation</h3>
-          <p data-en="Building and activating effective partnerships within organizational and community contexts. 2 training hours." data-ar="بناء وتفعيل الشراكات الفعّالة في السياقات المؤسسية والمجتمعية. ساعتان تدريبيتان.">Building and activating effective partnerships within organizational and community contexts. 2 training hours.</p>
-          <span class="cert-big-date">2023</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <footer>
-    <p data-en="© 2025 Remas Alroubie. All rights reserved." data-ar=".© 2025 ريماس الربيعي. جميع الحقوق محفوظة">© 2025 Remas Alroubie. All rights reserved.</p>
-  </footer>
-
-  <script>
+<li><a data-ar="رحلتي" data-en="Journey" href="journey.html">Journey</a></li><li><a data-ar="تواصل" data-en="Contact" href="contact.html">Contact</a></li><li><button class="lang-btn" onclick="toggleLang()">العربية</button></li>
+</ul>
+</nav>
+<!-- HERO -->
+<div class="cert-hero">
+<p class="cert-hero-label" data-ar="مسيرتي التعليمية" data-en="My Learning Journey">My Learning Journey</p>
+<h1 data-ar="شهاداتي" data-en="Certificates">Certificates</h1>
+<p data-ar="مجموعة من الدورات والبرامج التي أتممتها في مجالات التقنية والتصميم والتطوير المهني." data-en="A collection of courses and programs I've completed across technology, design, and professional development.">A collection of courses and programs I've completed across technology, design, and professional development.</p>
+</div>
+<!-- COUNTER STATS -->
+<div class="cert-stats">
+<div class="cert-stats-inner">
+<div class="cert-stat fade-in">
+<div class="cert-stat-num" id="count-certs">0</div>
+<div class="cert-stat-label" data-ar="شهادة" data-en="Certificates">Certificates</div>
+</div>
+<div class="cert-stat fade-in">
+<div class="cert-stat-num" id="count-hours">0</div>
+<div class="cert-stat-label" data-ar="ساعة تدريبية" data-en="Training Hours">Training Hours</div>
+</div>
+<div class="cert-stat fade-in">
+<div class="cert-stat-num" id="count-platforms">0</div>
+<div class="cert-stat-label" data-ar="منصة" data-en="Platforms">Platforms</div>
+</div>
+</div>
+</div>
+<!-- CERTIFICATES GRID -->
+<div class="cert-section">
+<p class="cert-section-label" data-ar="جميع الشهادات — الأحدث أولاً" data-en="All Certificates — Newest First">All Certificates — Newest First</p>
+<div class="section-divider"></div>
+<div class="cert-big-grid"><div class="cert-big-card fade-in" onclick="openCertModal('images/cert-consulting-championship-2026.webp')"><div class="cert-big-img"><img alt="Certificate of Honor" src="images/cert-consulting-championship-2026.webp"/></div><div class="cert-big-body"><span class="cert-big-platform" data-ar="أرامكو · أكاديمية Strategic Gears" data-en="Aramco · Strategic Gears Academy">Aramco · Strategic Gears Academy</span><h3 class="" data-ar="مسابقة الاستشارات — شهادة تكريم" data-en="Consulting Championship — Certificate of Honor">Consulting Championship — Certificate of Honor</h3><p class="" data-ar="8 ساعات CPD" data-en="8 CPD hours">8 CPD hours</p><span class="cert-big-date">15 December 2026</span></div></div>
+<!-- EY: CV & LinkedIn Profile -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-ey-interview-skills.jpg')">
+<div class="cert-big-img">
+<img alt="EY Ripples interview skills Workshop" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;📄&lt;/div&gt;'" src="images/cert-ey-interview-skills.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="EY" data-en="EY">EY</span>
+<h3 data-ar="ورشة عمل مقدمة من EY عن مهارات المقابلة الشخصية " data-en="interview skills Workshop"> EY Ripples interview skills Workshop</h3>
+<p data-ar="ورشة عمل مقدمة من EY عن مهارات المقابلة الشخصية " data-en="Completed a professional development Workshop About interview skills ">Completed a professional development Workshop About interview skills.</p>
+<span class="cert-big-date">November 2026</span>
+</div>
+</div>
+<!--uqu :Financial Literacy & Personal Budgeting -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-uqu-Financial-culture.jpg')">
+<div class="cert-big-img">
+<img alt="Financial Literacy &amp; Personal Budgeting" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;📄&lt;/div&gt;'" src="images/cert-uqu-Financial-culture.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="جامعة أم القرى " data-en="Umm Al-Qura University">Umm Al-Qura University</span>
+<h3 data-ar="الثقافة المالية والميزانية الشخصية" data-en="Financial Literacy &amp; Personal Budgeting">Financial Literacy &amp; Personal Budgeting</h3>
+<p data-ar="شهادة حضور لدورة تدريبية مدتها 3 ساعات، مقدمة من عمادة شؤون الطلاب." data-en="Attendance certificate for a 3-hour training course, Deanship of Student Affairs.">Attendance certificate for a 3-hour training course, Deanship of Student Affairs.</p>
+<span class="cert-big-date">November 2026</span>
+</div>
+</div>
+<!-- EY: CV & LinkedIn Profile -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-ey-cv-linkedin.jpg')">
+<div class="cert-big-img">
+<img alt="EY Ripples How to Write a Resume &amp; LinkedIn Profile Development Workshop" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;📄&lt;/div&gt;'" src="images/cert-ey-cv-linkedin.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="EY" data-en="EY">EY</span>
+<h3 data-ar="ورشة عمل EY Ripples حول كتابة السيرة الذاتية وتطوير الملف الشخصي على LinkedIn" data-en="CV &amp; LinkedIn Profile"> EY Ripples How to Write a Resume &amp; LinkedIn Profile Development Workshop</h3>
+<p data-ar="إتمام ورشة عمل  في التطوير المهني حول إعداد سيرة ذاتية فعّالة وتحسين الملف الشخصي على LinkedIn." data-en="Completed a professional development Workshop on building an effective CV and LinkedIn profile.">Completed a professional development Workshop on building an effective CV and LinkedIn profile. </p>
+<span class="cert-big-date">November 2026</span>
+</div>
+</div>
+<!--  Microsoft Fabric — June 2026 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-microsoft-fabric.jpg')">
+<div class="cert-big-img">
+<img alt="Microsoft Fabric Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;🏢&lt;/div&gt;'" src="images/cert-microsoft-fabric.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="مايكروسوفت" data-en="Microsoft">Microsoft</span>
+<h3 data-ar="البدء مع مستودعات البيانات في Microsoft Fabric" data-en="Get Started with Data Warehouses in Microsoft Fabric">Get Started with Data Warehouses in Microsoft Fabric</h3>
+<p data-ar="أتممت دورة مايكروسوفت الرسمية في مستودعات البيانات باستخدام Microsoft Fabric." data-en="Completed Microsoft's official course on data warehousing using Microsoft Fabric.">Completed Microsoft's official course on data warehousing using Microsoft Fabric.</p>
+<span class="cert-big-date">June 2026</span>
+</div>
+</div>
+<!--  Data Structures — 2025 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-data-structures.jpg')">
+<div class="cert-big-img">
+<img alt="Data Structures Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;🗂️&lt;/div&gt;'" src="images/cert-data-structures.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="كورسات كود" data-en="KorsatCode">KorsatCode</span>
+<h3 data-ar="دورة هياكل البيانات الكاملة" data-en="Data Structures Full Course">Data Structures Full Course</h3>
+<p data-ar="أتممت دورة كاملة باللغة العربية في هياكل البيانات من منصة كورسات كود." data-en="Completed a full Arabic-language course on Data Structures from KorsatCode.">Completed a full Arabic-language course on Data Structures from KorsatCode.</p>
+<span class="cert-big-date">2025</span>
+</div>
+</div>
+<!-- Java 103 — 2025 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-java.jpg')">
+<div class="cert-big-img">
+<img alt="Java Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;💻&lt;/div&gt;'" src="images/cert-java.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="منصة سَطر · أكاديمية طويق" data-en="Satar · Tuwaiq Academy">Satar · Tuwaiq Academy</span>
+<h3 data-ar="جافا 103 — المستوى المتقدم" data-en="Java 103 — Advanced Level">Java 103 — Advanced Level</h3>
+<p data-ar="دورة برمجة Java متقدمة تغطي مفاهيم البرمجة الكائنية وحل المشكلات. 7 ساعات تدريبية." data-en="Advanced Java programming course covering OOP concepts and problem-solving. 7 training hours.">Advanced Java programming course covering OOP concepts and problem-solving. 7 training hours.</p>
+<span class="cert-big-date">2025</span>
+</div>
+</div>
+<!--  Digital Design — 2024 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-digital-design.jpg')">
+<div class="cert-big-img">
+<img alt="Digital Design Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;🎨&lt;/div&gt;'" src="images/cert-digital-design.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="وزارة التعليم · المملكة العربية السعودية" data-en="Ministry of Education · Saudi Arabia">Ministry of Education · Saudi Arabia</span>
+<h3 data-ar="التصميم الرقمي" data-en="Digital Design">Digital Design</h3>
+<p data-ar="برنامج اختياري في التصميم الرقمي خلال الفصل الدراسي الثالث للعام الدراسي 1445هـ." data-en="Elective program in Digital Design during the third semester of the academic year 1445H.">Elective program in Digital Design during the third semester of the academic year 1445H.</p>
+<span class="cert-big-date">2024</span>
+</div>
+</div>
+<!--  HR — 2024 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-hr.jpg')">
+<div class="cert-big-img">
+<img alt="HR Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;👥&lt;/div&gt;'" src="images/cert-hr.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="هدف · دروب" data-en="HADAF · Doroob">HADAF · Doroob</span>
+<h3 data-ar="مقدمة في مهام الموارد البشرية" data-en="Introduction to Human Resources Functions">Introduction to Human Resources Functions</h3>
+<p data-ar="مقدمة في وظائف الموارد البشرية الأساسية. 4 ساعات تدريبية." data-en="Introduction to core HR functions and workplace practices. 4 training hours.">Introduction to core HR functions and workplace practices. 4 training hours.</p>
+<span class="cert-big-date">2024</span>
+</div>
+</div>
+<!--  3D Printing — 2024 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-3d.jpg')">
+<div class="cert-big-img">
+<img alt="3D Printing Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;🖨️&lt;/div&gt;'" src="images/cert-3d.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="هدف · دروب" data-en="HADAF · Doroob">HADAF · Doroob</span>
+<h3 data-ar="الطباعة ثلاثية الأبعاد في سوق العمل" data-en="3D Printing in the Labor Market">3D Printing in the Labor Market</h3>
+<p data-ar="تطبيقات ومستقبل تقنية الطباعة ثلاثية الأبعاد. ساعتان تدريبيتان." data-en="Applications and future of 3D printing technology in professional environments. 2 training hours.">Applications and future of 3D printing technology in professional environments. 2 training hours.</p>
+<span class="cert-big-date">2024</span>
+</div>
+</div>
+<!--  Accounting — 2023 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-accounting.jpg')">
+<div class="cert-big-img">
+<img alt="Accounting Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;📊&lt;/div&gt;'" src="images/cert-accounting.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="دروب · صندوق تنمية الموارد البشرية" data-en="Doroob · HRDF">Doroob · HRDF</span>
+<h3 data-ar="معايير المحاسبة الدولية في القطاع العام" data-en="International Accounting Standards in the Public Sector">International Accounting Standards in the Public Sector</h3>
+<p data-ar="مبادئ معايير المحاسبة الدولية للقطاع العام وتطبيقها. 5 ساعات تدريبية." data-en="IPSAS principles and their application in public sector financial reporting. 5 training hours.">IPSAS principles and their application in public sector financial reporting. 5 training hours.</p>
+<span class="cert-big-date">2023</span>
+</div>
+</div>
+<!--  LinkedIn — 2023 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-linkedin.jpg')">
+<div class="cert-big-img">
+<img alt="LinkedIn Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;🔍&lt;/div&gt;'" src="images/cert-linkedin.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="دروب · صندوق تنمية الموارد البشرية" data-en="Doroob · HRDF">Doroob · HRDF</span>
+<h3 data-ar="استقطاب المواهب عبر LinkedIn" data-en="Talent Acquisition via LinkedIn">Talent Acquisition via LinkedIn</h3>
+<p data-ar="استراتيجيات استقطاب المواهب واستخدام LinkedIn بفاعلية. ساعة تدريبية." data-en="Strategies for sourcing and attracting talent using LinkedIn effectively. 1 training hour.">Strategies for sourcing and attracting talent using LinkedIn effectively. 1 training hour.</p>
+<span class="cert-big-date">2023</span>
+</div>
+</div>
+<!--  New Technologies — 2023 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-tech.jpg')">
+<div class="cert-big-img">
+<img alt="Tech Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;🤖&lt;/div&gt;'" src="images/cert-tech.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="دروب · صندوق تنمية الموارد البشرية" data-en="Doroob · HRDF">Doroob · HRDF</span>
+<h3 data-ar="التقنيات الحديثة وأثرها على وظائف المستقبل" data-en="New Technologies and Their Impact on Future Jobs">New Technologies and Their Impact on Future Jobs</h3>
+<p data-ar="التقنيات الناشئة وكيف تعيد تشكيل المسارات المهنية وسوق العمل. ساعة تدريبية." data-en="Emerging technologies and how they reshape career paths and the job market. 1 training hour.">Emerging technologies and how they reshape career paths and the job market. 1 training hour.</p>
+<span class="cert-big-date">2023</span>
+</div>
+</div>
+<!--  Partnerships — 2023 -->
+<div class="cert-big-card fade-in" onclick="openCertModal('images/cert-partnerships.jpg')">
+<div class="cert-big-img">
+<img alt="Partnerships Certificate" onerror="this.parentElement.innerHTML='&lt;div class=\'cert-big-img-fallback\'&gt;🤝&lt;/div&gt;'" src="images/cert-partnerships.jpg"/>
+</div>
+<div class="cert-big-body">
+<span class="cert-big-platform" data-ar="دروب · صندوق تنمية الموارد البشرية" data-en="Doroob · HRDF">Doroob · HRDF</span>
+<h3 data-ar="تفعيل الشراكات" data-en="Partnerships Activation">Partnerships Activation</h3>
+<p data-ar="بناء وتفعيل الشراكات الفعّالة في السياقات المؤسسية والمجتمعية. ساعتان تدريبيتان." data-en="Building and activating effective partnerships within organizational and community contexts. 2 training hours.">Building and activating effective partnerships within organizational and community contexts. 2 training hours.</p>
+<span class="cert-big-date">2023</span>
+</div>
+</div>
+</div>
+</div>
+<footer>
+<p data-ar=".© 2026 ريماس الربيعي. جميع الحقوق محفوظة" data-en="© 2026 Remas Alroubie. All rights reserved.">© 2026 Remas Alroubie. All rights reserved.</p>
+</footer>
+<script>
     // ===== MODAL =====
     function openCertModal(src) {
       document.getElementById('modalImg').src = src;
@@ -541,9 +505,9 @@
       entries.forEach(e => {
         if (e.isIntersecting && !counted) {
           counted = true;
-          animateCounter('count-certs', 13, 1200);
-          animateCounter('count-hours', 25, 1500);
-          animateCounter('count-platforms', 6, 1000);
+          animateCounter('count-certs', 14, 1200);
+          animateCounter('count-hours', 33, 1500);
+          animateCounter('count-platforms', 7, 1000);
         }
       });
     }, { threshold: 0.3 });
@@ -562,6 +526,5 @@
     }, { threshold: 0.1 });
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
   </script>
-
 </body>
 </html>
